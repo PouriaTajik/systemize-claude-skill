@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="How it works: deep interview to tailored blueprint">
+  <defs>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .h { font-weight: 700; fill: #0f1720; }
+      .s { fill: #48596b; }
+      .w { fill: #ffffff; font-weight: 700; }
+    </style>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#4cc2a4"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="460" fill="#ffffff"/>
+  <text x="600" y="46" class="t h" font-size="30" text-anchor="middle">How it works</text>
+
+  <!-- Step 1: Deep interview -->
+  <rect x="50" y="90" width="300" height="300" rx="16" fill="#f2f5f8" stroke="#dce3ea"/>
+  <circle cx="90" cy="132" r="18" fill="#4cc2a4"/><text x="90" y="139" class="t w" font-size="19" text-anchor="middle">1</text>
+  <text x="122" y="139" class="t h" font-size="22">Deep interview</text>
+  <text x="74" y="185" class="t s" font-size="16.5">Not 2–3 questions — themed</text>
+  <text x="74" y="211" class="t s" font-size="16.5">rounds that reflect &amp; dig.</text>
+  <text x="74" y="253" class="t s" font-size="15">• Snapshot</text>
+  <text x="74" y="279" class="t s" font-size="15">• Goals &amp; constraints</text>
+  <text x="74" y="305" class="t s" font-size="15">• Acquire → … → finance</text>
+  <text x="74" y="331" class="t s" font-size="15">• Leak diagnosis</text>
+  <text x="74" y="357" class="t s" font-size="15">• Automation triage</text>
+
+  <!-- Step 2: Model-aware -->
+  <rect x="450" y="90" width="300" height="300" rx="16" fill="#f2f5f8" stroke="#dce3ea"/>
+  <circle cx="490" cy="132" r="18" fill="#4cc2a4"/><text x="490" y="139" class="t w" font-size="19" text-anchor="middle">2</text>
+  <text x="522" y="139" class="t h" font-size="22">Model-aware</text>
+  <text x="474" y="185" class="t s" font-size="16.5">Goes deeper using your</text>
+  <text x="474" y="211" class="t s" font-size="16.5">business model's playbook.</text>
+  <g class="t" font-size="15.5">
+    <rect x="474" y="238" width="118" height="34" rx="17" fill="#e4eef0" stroke="#c7ddd8"/><text x="533" y="260" class="s" text-anchor="middle">SaaS</text>
+    <rect x="606" y="238" width="128" height="34" rx="17" fill="#e4eef0" stroke="#c7ddd8"/><text x="670" y="260" class="s" text-anchor="middle">E-commerce</text>
+    <rect x="474" y="284" width="140" height="34" rx="17" fill="#e4eef0" stroke="#c7ddd8"/><text x="544" y="306" class="s" text-anchor="middle">Marketplace</text>
+    <rect x="628" y="284" width="106" height="34" rx="17" fill="#e4eef0" stroke="#c7ddd8"/><text x="681" y="306" class="s" text-anchor="middle">Services</text>
+  </g>
+  <text x="474" y="352" class="t s" font-size="14.5" font-style="italic">Hybrids? Reads the closest fit.</text>
+
+  <!-- Step 3: Blueprint -->
+  <rect x="850" y="90" width="300" height="300" rx="16" fill="#0f1720"/>
+  <circle cx="890" cy="132" r="18" fill="#4cc2a4"/><text x="890" y="139" class="t" font-size="19" fill="#0f1720" font-weight="700" text-anchor="middle">3</text>
+  <text x="922" y="139" class="t" font-size="22" font-weight="700" fill="#ffffff">Your blueprint</text>
+  <text x="874" y="185" class="t" font-size="16.5" fill="#9fb3c8">Tailored, ranked, measurable.</text>
+  <text x="874" y="228" class="t" font-size="15.5" fill="#4cc2a4" font-weight="700">FIX-FIRST</text>
+  <text x="874" y="252" class="t" font-size="14.5" fill="#c9d6e2">Broken processes to redesign</text>
+  <text x="874" y="272" class="t" font-size="14.5" fill="#c9d6e2">before you automate anything.</text>
+  <text x="874" y="312" class="t" font-size="15.5" fill="#4cc2a4" font-weight="700">AUTOMATE-NEXT</text>
+  <text x="874" y="336" class="t" font-size="14.5" fill="#c9d6e2">Only the stable ones — with a</text>
+  <text x="874" y="356" class="t" font-size="14.5" fill="#c9d6e2">30/60/90 order of operations.</text>
+
+  <!-- arrows -->
+  <line x1="360" y1="240" x2="440" y2="240" stroke="#4cc2a4" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="760" y1="240" x2="840" y2="240" stroke="#4cc2a4" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="600" y="432" class="t" font-size="17" fill="#0f1720" font-weight="600" text-anchor="middle">Automation amplifies whatever you already have — so design the process first.</text>
+</svg>
